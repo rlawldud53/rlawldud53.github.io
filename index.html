@@ -208,7 +208,7 @@ footer{
     <a href="assets/cv.pdf">CV</a>
   </div>
 
-  <p>I am an integrated M.S./Ph.D. student at <a href="https://www.kaist.ac.kr/en/">KAIST</a>, in the <a href="https://gsai.kaist.ac.kr/?lang=en">Kim Jaechul Graduate School of AI</a>. I work at <a href="https://cvlab.kaist.ac.kr">CVLAB</a>, advised by Prof. <a href="https://cvlab.kaist.ac.kr">Seungryong Kim</a>. Currently, I am also a Research Intern at <a href="https://www.kakaocorp.com">Kakao Corp.</a>, with the Visual Content Generative AI team.</p>
+  <p>I am an integrated M.S./Ph.D. student at <a href="https://www.kaist.ac.kr/en/">KAIST</a>, in the <a href="https://gsai.kaist.ac.kr/?lang=en">Kim Jaechul Graduate School of AI</a>. I work at <a href="https://cvlab.kaist.ac.kr">CVLAB</a>, advised by Prof. <a href="https://cvlab.kaist.ac.kr">Seungryong Kim</a>. Previously, I was a Research Intern at <a href="https://www.kakaocorp.com">Kakao Corp.</a>, with the Visual Content Generative AI team.</p>
 
   <p>My research interests lie in generative models for images and video. Recent topics include video generation, efficient inference, and representation learning in diffusion transformers.</p>
 
@@ -260,7 +260,7 @@ footer{
   <div class="pt">L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory</div>
   <div class="pa">Jinhyeok Choi*, JoungBin Lee*, Jongmin Lee, Minkyeong Jeon, <b>Jiyoung Kim</b>, Kaeun Han, Yoonjin Yoon, Seungryong Kim</div>
   <div class="paf"><span class="affchip">KAIST AI</span><span class="affchip">Ewha Womans University</span><span class="affchip">KAIST Urban AI Institute</span></div>
-  <div class="pv"><span class="vbadge vb-soft">arXiv</span><em>preprint</em>, 2026 <span class="badge">under review</span></div>
+  <div class="pv"><span class="vbadge vb-iclr">ICLR</span><em>International Conference on Learning Representations</em>, 2027</div>
   <div class="plinks">
     <span class="abswrap"><span class="absbtn" tabindex="0">Abstract</span><span class="abspop">Interactive world models generate visual content conditioned on user actions, yet maintaining spatial consistency over long-horizon exploration in real time remains challenging. Existing approaches rely on either temporal context or explicit 3D memory, both of which scale poorly because memory grows with the length of the generated stream. Moreover, explicit 3D memories condition latent video generators by re-encoding RGB renderings, which precludes real-time generation. In this paper, we introduce a Latent 3D Gaussian Memory (L3G) that combines the efficiency of feed-forward reconstruction with a compact, rapidly renderable scene representation. Building on this memory, we propose L3G-World, in which a memory updater and a video diffusion transformer (DiT) alternate autoregressively to generate spatially consistent worlds. The memory updater spawns Gaussians in newly observed regions and refines existing ones, so that the memory grows with scene extent rather than stream length. Each Gaussian further stores a VAE latent feature, allowing the memory to be rendered directly into the DiT's latent space without VAE re-encoding. Experiments show that L3G-World achieves state-of-the-art generation quality and long-horizon spatial consistency, with up to 38.6x fewer 3D primitives, 3.2x faster memory updates, and 359x faster memory rendering relative to the most efficient prior 3D-memory baseline for each metric, enabling real-time world generation at 9 FPS.</span></span>
     <a href="https://arxiv.org/abs/2610.40614">Paper</a>
@@ -276,7 +276,7 @@ footer{
   <div class="pt">GRACE: Generation-aware Latent Compression for Efficient Video Generation</div>
   <div class="pa"><b>Jiyoung Kim</b>, Paul Hyunbin Cho, Jisu Nam, Donghoon Lee, Hyunsung Go, Yeonkyeong Lee, Hansaem Kim, Seungryong Kim</div>
   <div class="paf"><span class="affchip">KAIST AI</span><span class="affchip">Kakao Corp.</span></div>
-  <div class="pv"><span class="vbadge vb-soft">arXiv</span><em>preprint</em>, 2026 <span class="badge">under review</span></div>
+  <div class="pv"><span class="vbadge vb-iclr">ICLR</span><em>International Conference on Learning Representations</em>, 2027</div>
   <div class="plinks">
     <span class="abswrap"><span class="absbtn" tabindex="0">Abstract</span><span class="abspop">Highly compressed video autoencoders offer an effective way to accelerate video diffusion models, as the Diffusion Transformer (DiT) operates on far fewer tokens. However, such autoencoders are challenging to train, since a higher compression ratio degrades reconstruction quality and recovering it requires more channels, which is known to slow the convergence of the DiT. The compressed latent also differs from the one the DiT was trained on, so the pretrained DiT must be either retrained from scratch or adapted at considerable cost. Compressing the autoencoder the DiT was trained with appears to preserve compatibility, yet optimizing it for reconstruction alone still shifts the latent away from the distribution the DiT has learned. To address this, we propose Generation-Aware Latent Compression for Efficient Video Generation (GRACE), a two-stage framework that compresses a pretrained video autoencoder while keeping it compatible with the pretrained DiT. Specifically, we keep a frozen base latent from the pretrained encoder and learn a residual latent for the information lost under stronger compression, while aligning the compressed latent with the pretrained latent in the feature space of the frozen DiT so that the autoencoder is optimized for generation. We then adapt the DiT with lightweight fine-tuning and asymmetric denoising, where the base is denoised ahead of the residual. GRACE reduces the token count of Wan2.1-I2V-14B by 8x and its latency by 11.1x at 480x832x81, while matching the generation quality of the pretrained pipeline before compression on VBench.</span></span>
     <a href="https://arxiv.org/abs/2610.10524">Paper</a>
@@ -411,7 +411,7 @@ footer{
 </div>
 
 <footer>
-  &copy; 2026 Jiyoung Kim &middot; Last updated October 2026
+  &copy; 2026 Jiyoung Kim &middot; Last updated December 2026
 </footer>
 
 </div>
